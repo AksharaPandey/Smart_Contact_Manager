@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-th-text="${title}">Home</title>
+    <style>
+        .container {
+            border: 2px solid black;
+            padding: 10px;
+            margin: 10px;
+            background: whitesmoke;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1 data-th-text="${title}">Welcome to home page</h1>
+        <p data-th-text="${subtitle}">Subtitle</p>
+        <a th:href="${github}">Github</a>
+    </div>
+</body>
+
+</html>
