@@ -1,0 +1,10 @@
+<div class="parent-fragment" th:fragment="parent(content)">
+    <h1>This is parent fragment</h1>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Similique, hic corrupti fuga expedita animi
+        consequuntur, explicabo, nobis odit culpa praesentium sed. Iure eius, cum quas quo iste sapiente quibusdam illo.
+    </p>
+    <div th:replace="${content}"></div>
+    <div th:fragment="test(content)">
+        <div th:replace="${content}"></div>
+    </div>
+</div>
