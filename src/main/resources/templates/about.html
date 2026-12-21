@@ -1,27 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" th:replace="~{base :: parent(~{::#content},~{::title}, ~{::script})}">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>About Page</title>
 </head>
 
 <body>
-    <h1>This is about page</h1>
-    <hr>
-    <div class="host-tag" th:replace="${isLogin} ? ~{base :: parent(~{::#content})} : ~{base :: test}">
-        <div id="content">
-            <section>
-                <h1>User is Logged in</h1>
-                <h2>Dynamic Content</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, saepe sit! Quam, amet.</p>
-            </section>
-            <button class="bg-blue-800 hover:bg-blue-500 px-6 py-2 rounded text-white cursor-pointer">
-                Click on Dynamic Content
-            </button>
-        </div>
+    <div id="content">
+        <h1>About Page</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora, aspernatur porro maxime nemo tenetur, amet
+            at in explicabo eveniet, corporis perspiciatis facere deleniti! Repudiandae nisi, in officia molestias ullam
+            error.</p>
     </div>
+
+    <script>
+        console.log("about page");
+    </script>
+
 </body>
 
 </html>
